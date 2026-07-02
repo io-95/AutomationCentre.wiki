@@ -1,0 +1,21 @@
+[Home](https://github.com/io-95/RecipeSearch/wiki)
+
+<details open>
+ <summary>Architecture</summary>
+
+ 1. [Introduction and Goals]()
+ 2. [Context Boundary]()
+ 3. [Solution Strategy]()
+ 4. [Building Block View]()
+ 5. [Runtime View]()
+</details>
+
+<details open>
+ <summary>User Interface</summary>
+
+ 1. [Introduction]()
+ 2. [Mochups Mobile]()
+ 3. [Styleguide]()
+</details>
+
+[Development Guidlines]()
