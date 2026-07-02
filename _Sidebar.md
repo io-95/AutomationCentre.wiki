@@ -1,4 +1,4 @@
-[Home](https://github.com/io-95/RecipeSearch/wiki)
+[Home](https://github.com/io-95/AutomationCentre/wiki/)
 
 <details open>
  <summary>Architecture</summary>
