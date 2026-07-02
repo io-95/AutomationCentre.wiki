@@ -3,7 +3,7 @@
 <details open>
  <summary>Architecture</summary>
 
- 1. [Introduction and Goals]()
+ 1. [Introduction and Goals](https://github.com/io-95/AutomationCentre/wiki/Introduction-and-Goals)
  2. [Context Boundary]()
  3. [Solution Strategy]()
  4. [Building Block View]()
