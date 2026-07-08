@@ -8,4 +8,4 @@
 
 ## 2.3 Context Boundary
 Figure 1 illustrates the context boundary of the AutomationCentre application. The user interacts with the application, which stores settings and wallpaper links in its SQLite database and communicates with the operating system to update the device wallpaper.
-<img width="602" height="221" alt="context_boundry" src="https://github.com/user-attachments/assets/e6979a0f-888c-4c2c-a2b0-e66b13acfaa0" />
+<img width="596" height="191" alt="context_boundry" src="https://github.com/user-attachments/assets/87dfbb0a-5b5e-4460-8063-6d2e493a81f1" />
