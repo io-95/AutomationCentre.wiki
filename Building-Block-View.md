@@ -19,3 +19,25 @@
 
 ### System Integration
 - **WallpaperManagerAdapter:** Provides an abstraction over the Android Wallpaper API and applies wallpaper changes to the operating system.
+
+## 4.2 Important Relationships
+
+### 4.2.1 UI Layer – Application Logic
+
+The UI components do not access the persistence layer directly. 
+Wallpaper-related operations are delegated to the `WallpaperPairManager`, while application settings are handled through the `SettingsManager`. 
+This separation keeps UI components independent of the underlying application and persistence logic.
+
+### 4.2.2 Application Logic – Persistence
+
+The `WallpaperPairManager` and `SettingsManager` use their respective repositories to store and retrieve data. 
+The repositories encapsulate all database-specific operations and provide an abstraction over the SQLite database.
+
+### 4.2.3 Wallpaper Scheduling – System Integration
+
+The `WallpaperScheduler` determines when a wallpaper change should occur based on the configured settings. 
+When a change is required, it delegates the actual update to the `WallpaperManagerAdapter`. 
+The adapter encapsulates the interaction with the Android Wallpaper API, separating scheduling logic from Android-specific system integration.
+
+## 4.3 Building Block Diagram
+<img width="1169" height="1654" alt="building_block_diagram" src="https://github.com/user-attachments/assets/dca71930-6cc4-4b91-9406-c2630017d36d" />
