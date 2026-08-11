@@ -40,4 +40,5 @@ When a change is required, it delegates the actual update to the `WallpaperManag
 The adapter encapsulates the interaction with the Android Wallpaper API, separating scheduling logic from Android-specific system integration.
 
 ## 4.3 Building Block Diagram
-<img width="1169" height="1654" alt="building_block_diagram" src="https://github.com/user-attachments/assets/dca71930-6cc4-4b91-9406-c2630017d36d" />
+<img width="1169" height="1654" alt="building_block_diagram" src="https://github.com/user-attachments/assets/ffb7d6a9-e57a-4761-be91-571b319192a4" />
+
