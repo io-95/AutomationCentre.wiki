@@ -7,7 +7,7 @@
  2. [Context Boundary](https://github.com/io-95/AutomationCentre/wiki/Context-Boundary)
  3. [Solution Strategy](https://github.com/io-95/AutomationCentre/wiki/Solution-Strategy)
  4. [Building Block View](https://github.com/io-95/AutomationCentre/wiki/Building-Block-View)
- 5. [Runtime View]()
+ 5. [Runtime View](https://github.com/io-95/AutomationCentre/wiki/5.-Runtime-View)
 </details>
 
 <details open>
