@@ -7,7 +7,7 @@
  2. [Constraints](https://github.com/io-95/AutomationCentre/wiki/Constraints)
  3. [Context and Scope](https://github.com/io-95/AutomationCentre/wiki/Context-and-Scope)
  4. [Solution Strategy](https://github.com/io-95/AutomationCentre/wiki/Solution-Strategy)
- 5. [Building Block View](https://github.com/io-95/AutomationCentre/wiki/5.-Building-Block-View)
+ 5. [Building Block View](https://github.com/io-95/AutomationCentre/wiki/Building-Block-View)
 </details>
 
 <details open>
