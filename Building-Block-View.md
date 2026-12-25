@@ -1,44 +1,28 @@
-# 4. Building Block View
+# 4. Solution Strategy
 
-## 4.1 Overview
+## 4.1 Basic Architecture
+The app follows **MVVM** with Jetpack Compose. Each screen is a composable that observes the state of its ViewModel. ViewModels call managers in the application logic, which use repositories for persistence. The UI never accesses persistence directly.
 
-### UI Layer
-- **LandingPage:** Displays all wallpaper pairs created by the user. From this page, users can activate or delete wallpaper pairs and navigate to the page for creating new pairs.
-- **SettingsPage:** Allows users to configure application settings and wallpaper-related system preferences.
-- **DetailViewPage:** Displays detailed information about a selected wallpaper pair. Users can preview, edit, activate, or delete the selected pair.
-- **CreatePairPage:** Allows users to create a new wallpaper pair by selecting wallpapers, entering a name and description, and viewing a live preview of the home screen and lock screen in both light and dark mode.
+## 4.2 Core Decisions
+| Goal | Approach |
+|---|---|
+| Switch no later than 5 minutes, without exact alarms | The app is itself a **live wallpaper** (`WallpaperService`). Whenever the wallpaper becomes visible, it compares the current time with the sun times and draws the light or the dark image. No alarms are needed ([ADR-001](09-Architecture-Decisions)). |
+| No flash of the old image | Both images of the active pair stay decoded in memory, so redrawing takes only milliseconds. When the screen turns off shortly before a sun event, the engine already draws the next image. |
+| Lock screens that block live wallpapers | Fallback: the app sets the lock screen image with `WallpaperManager` (`FLAG_LOCK`). There the switch can come later. |
+| Pairs that never break | Images are copied into app storage when a pair is created ([ADR-002](09-Architecture-Decisions)). |
+| Sun times without network | Sunrise and sunset are calculated offline from the stored location. |
 
-### Application Logic
-- **SettingsManager:** Manages application settings and acts as an intermediary between the `SettingsPage` and the `SettingsRepository`.
-- **WallpaperPairManager:** Manages wallpaper pairs and coordinates all operations requested by the `LandingPage`, `DetailViewPage`, and `CreatePairPage`. It encapsulates the application's wallpaper-related business logic and provides the required data during runtime.
-- **WallpaperScheduler:** Determines when wallpapers should be changed according to the configured schedule and notifies the `WallpaperManagerAdapter`. It also provides the required wallpaper information for the update process.
+## 4.3 Technology Stack
+- **Language:** Kotlin ([ADR-003](09-Architecture-Decisions)).
+- **UI:** Jetpack Compose, Material Design 3.
+- **Persistence:** Room for pairs, DataStore for settings, app-specific storage for images.
+- **System integration:** `WallpaperService`, `WallpaperManager`, Photo Picker, broadcast receivers for system events.
 
-### Persistence
-- **WallpaperRepository:** Encapsulates all access to the SQLite database for wallpaper pairs. It is responsible for creating, reading, updating, and deleting wallpaper pair data.
-- **SettingsRepository:** Encapsulates all access to application settings stored in the SQLite database.
-
-### System Integration
-- **WallpaperManagerAdapter:** Provides an abstraction over the Android Wallpaper API and applies wallpaper changes to the operating system.
-
-## 4.2 Important Relationships
-
-### 4.2.1 UI Layer – Application Logic
-
-The UI components do not access the persistence layer directly. 
-Wallpaper-related operations are delegated to the `WallpaperPairManager`, while application settings are handled through the `SettingsManager`. 
-This separation keeps UI components independent of the underlying application and persistence logic.
-
-### 4.2.2 Application Logic – Persistence
-
-The `WallpaperPairManager` and `SettingsManager` use their respective repositories to store and retrieve data. 
-The repositories encapsulate all database-specific operations and provide an abstraction over the SQLite database.
-
-### 4.2.3 Wallpaper Scheduling – System Integration
-
-The `WallpaperScheduler` determines when a wallpaper change should occur based on the configured settings. 
-When a change is required, it delegates the actual update to the `WallpaperManagerAdapter`. 
-The adapter encapsulates the interaction with the Android Wallpaper API, separating scheduling logic from Android-specific system integration.
-
-## 4.3 Building Block Diagram
-<img width="1169" height="1654" alt="building_block_diagram" src="https://github.com/user-attachments/assets/ffb7d6a9-e57a-4761-be91-571b319192a4" />
+## 4.4 Achieving the Quality Goals
+| Quality goal | Measure |
+|---|---|
+| Reliability | Live wallpaper checks on every visibility change; receivers recalculate after boot and time changes. |
+| Efficiency | No background work between switches; drawing only on visibility changes. |
+| Usability | Styleguide with checked contrast; onboarding with one step per screen. |
+| Maintainability | MVVM layers, repositories as the only access to storage. |
 
