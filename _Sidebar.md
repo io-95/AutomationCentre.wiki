@@ -4,7 +4,7 @@
  <summary>Architecture</summary>
 
  1. [Introduction and Goals](https://github.com/io-95/AutomationCentre/wiki/Introduction-and-Goals)
- 2. [Context Boundary](https://github.com/io-95/AutomationCentre/wiki/Context-Boundary)
+ 2. [Constraints](https://github.com/io-95/AutomationCentre/wiki/Constraints)
  3. [Context and Scope](https://github.com/io-95/AutomationCentre/wiki/Context-and-Scope)
  4. [Building Block View](https://github.com/io-95/AutomationCentre/wiki/Building-Block-View)
  5. [Runtime View](https://github.com/io-95/AutomationCentre/wiki/5.-Runtime-View)
