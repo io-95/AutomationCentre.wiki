@@ -6,7 +6,7 @@
  1. [Introduction and Goals](https://github.com/io-95/AutomationCentre/wiki/Introduction-and-Goals)
  2. [Constraints](https://github.com/io-95/AutomationCentre/wiki/Constraints)
  3. [Context and Scope](https://github.com/io-95/AutomationCentre/wiki/Context-and-Scope)
- 4. [Building Block View](https://github.com/io-95/AutomationCentre/wiki/Building-Block-View)
+ 4. [Solution Strategy](https://github.com/io-95/AutomationCentre/wiki/Solution-Strategy)
  5. [Runtime View](https://github.com/io-95/AutomationCentre/wiki/5.-Runtime-View)
 </details>
 
