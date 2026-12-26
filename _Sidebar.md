@@ -10,6 +10,7 @@
  5. [Building Block View](https://github.com/io-95/AutomationCentre/wiki/Building-Block-View)
  6. [Runtime View](https://github.com/io-95/AutomationCentre/wiki/Runtime-View)
  7. [Crosscutting Concepts](https://github.com/io-95/AutomationCentre/wiki/Crosscutting-Concepts)
+ 9. [Architecture Decisions](https://github.com/io-95/AutomationCentre/wiki/Architecture-Decisions)
 </details>
 
 <details open>
