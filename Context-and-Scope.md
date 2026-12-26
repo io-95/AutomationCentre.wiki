@@ -29,4 +29,4 @@ flowchart LR
 ## 3.3 Internal Storage
 - **Room database:** wallpaper pairs (title, description, paths of the two images, active flag, ID, author, licence).
 - **DataStore:** settings (location, theme, prompt on time zone change).
-- **App-specific storage (`filesDir`):** copies of the chosen images, scaled to screen size. The app does not store links to the user's photos (see [ADR-002](09-Architecture-Decisions)).
+- **App-specific storage (`filesDir`):** copies of the chosen images, scaled to screen size. The app does not store links to the user's photos (see [ADR-002](https://github.com/io-95/AutomationCentre/wiki/Architecture-Decisions)).
