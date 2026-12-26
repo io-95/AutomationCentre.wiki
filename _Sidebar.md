@@ -18,9 +18,8 @@
 <details open>
  <summary>User Interface</summary>
 
- 1. [Introduction]()
- 2. [Mochups Mobile]()
- 3. [Styleguide]()
+ 1. [Mochups Mobile]()
+ 2. [Styleguide]()
 </details>
 
 [Development Guidlines]()
