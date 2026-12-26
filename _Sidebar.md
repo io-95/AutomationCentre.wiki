@@ -18,7 +18,7 @@
 <details open>
  <summary>User Interface</summary>
 
- 1. [Mochups Mobile]()
+ 1. [Mochups Mobile](https://github.com/io-95/AutomationCentre/wiki/Mockups-Mobile)
  2. [Styleguide]()
 </details>
 
