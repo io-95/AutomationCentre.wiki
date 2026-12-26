@@ -11,6 +11,7 @@
  6. [Runtime View](https://github.com/io-95/AutomationCentre/wiki/Runtime-View)
  7. [Crosscutting Concepts](https://github.com/io-95/AutomationCentre/wiki/Crosscutting-Concepts)
  9. [Architecture Decisions](https://github.com/io-95/AutomationCentre/wiki/Architecture-Decisions)
+ 11.[Risks and Technical Debt](https://github.com/io-95/AutomationCentre/wiki/Risks-and-Technical-Debt)
 </details>
 
 <details open>
