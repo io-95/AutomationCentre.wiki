@@ -9,6 +9,7 @@
  4. [Solution Strategy](https://github.com/io-95/AutomationCentre/wiki/Solution-Strategy)
  5. [Building Block View](https://github.com/io-95/AutomationCentre/wiki/Building-Block-View)
  6. [Runtime View](https://github.com/io-95/AutomationCentre/wiki/Runtime-View)
+ 7. [Crosscutting Concepts](https://github.com/io-95/AutomationCentre/wiki/Crosscutting-Concepts)
 </details>
 
 <details open>
