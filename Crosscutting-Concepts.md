@@ -20,7 +20,7 @@ No storage permission is needed: the Photo Picker grants access to the chosen im
 | Deleting the active pair | No pair is active; the wallpaper keeps the last image until another pair is enabled. |
 
 ## 8.3 Theming
-The app has its own light and dark mode (setting: system, light, dark), independent of the wallpaper. Colours, fonts and sizes are defined in the [Styleguide](Styleguide).
+The app has its own light and dark mode (setting: system, light, dark), independent of the wallpaper. Colours, fonts and sizes are defined in the [Styleguide](https://github.com/io-95/AutomationCentre/wiki/Styleguide).
 
 ## 8.4 Image Storage
 Chosen images are copied to `filesDir`, scaled to the screen size of the device. The database stores only these private paths. This keeps each pair self-contained, which also prepares it for a later store.
